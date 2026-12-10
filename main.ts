@@ -1,4 +1,11 @@
-// Baccarat Rouge 540: Write the Home Recipe — make.fun entry (v1).
+// Baccarat Rouge 540: Write the Home Recipe — make.fun entry (v2).
+//
+// v2 fixes v1's arithmetic defect: v1's drops added to 112, not the 120
+// (6 ml) the header claimed, so its "20%" dilution did not hold together
+// (112 drops ~ 5.6 ml in 29.6 ml total is 18.9%, not 20%). v2 rebalances
+// the blend so the drops sum to exactly 120: cedarwood 18 -> 20,
+// sugar-cane absolute 10 -> 12, oakmoss 10% 4 -> 6, jasmine 12 -> 14.
+// 120 drops = 6 ml concentrate + 24 ml alcohol = 30 ml at exactly 20%.
 //
 // main.ts writes one short DIY recipe to <MAKEFUN_OUTPUT_DIR>/entry.txt
 // (the grader sets MAKEFUN_OUTPUT_DIR; it defaults to /output).
@@ -9,9 +16,9 @@ import { join } from "node:path";
 const RECIPE = `BR540 AT HOME — inspired-by EDP, 30 ml (20%).
 
 CONCENTRATE (120 drops = 6 ml; 1 ml ~ 20 drops). Base first, then heart, then top, into a 30 ml amber bottle:
-Base: fir balsam 14, cedarwood 18, sugar-cane absolute 10, ambroxan 10% 12, oakmoss 10% 4.
+Base: fir balsam 14, cedarwood 20, sugar-cane absolute 12, ambroxan 10% 12, oakmoss 10% 6.
 Heart: amberwood 20, ambergris tincture 16 (or ambrette seed).
-Top: saffron 10% 6, jasmine absolute 12.
+Top: saffron 10% 6, jasmine absolute 14.
 DILUTE: add 24 ml perfumer’s alcohol (190 proof). Swirl, do not shake hard.
 MACERATE: 4 weeks, cool and dark; swirl gently once a week. Ready when the sharp alcohol edge is gone and the scent smells round on a test strip.
 WEAR: 2 sprays on warm skin; lasts 8-10 h. STORE: amber bottle, cool, dark, away from heat; use within 12 months.
